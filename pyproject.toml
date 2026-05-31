@@ -36,9 +36,9 @@ dependencies = [
 tpot = "tpot_cli.__main__:main"
 
 [project.urls]
-Homepage = "https://github.com/ForensicPort/tpot-cli"
-Repository = "https://github.com/ForensicPort/tpot-cli"
-Issues = "https://github.com/ForensicPort/tpot-cli/issues"
+Homepage = "https://github.com/ThreatSoftware/ForensicPort"
+Repository = "https://github.com/ThreatSoftware/ForensicPort"
+Issues = "https://github.com/ThreatSoftware/ForensicPort/issues"
 
 [tool.setuptools.packages.find]
 where = ["."]

@@ -34,8 +34,8 @@ Built for incident responders and malware analysts who need fast, scriptable acc
 ## Installation
 
 ```bash
-git clone https://github.com/ForensicPort/tpot-cli.git
-cd tpot-cli
+git clone https://github.com/ThreatSoftware/ForensicPort.git
+cd ForensicPort
 python3 -m venv .venv
 source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -e .
